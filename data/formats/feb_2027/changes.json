@@ -2,7 +2,7 @@
   "formatId": "feb_2027",
   "name": "NeoGoat February 2027",
   "status": "draft",
-  "updatedOn": "2026-11-23",
+  "updatedOn": "2026-11-29",
   "base": {
     "formatId": "dec_2026",
     "version": 7,
@@ -33,6 +33,12 @@
       "name": "Last Will",
       "from": "forbidden",
       "to": "limited"
+    },
+    {
+      "password": "28933734",
+      "name": "Mask of Darkness",
+      "from": "unlimited",
+      "to": "limited"
     }
   ],
   "removals": [
@@ -41,6 +47,18 @@
       "name": "Sylvan Hermitree",
       "pool": "Extra Card Pool",
       "from": "limited"
+    },
+    {
+      "password": "40771118",
+      "name": "Sentence of Doom",
+      "pool": "Extra Card Pool",
+      "from": "unlimited"
+    },
+    {
+      "password": "6614221",
+      "name": "Fog King",
+      "pool": "Extra Card Pool",
+      "from": "unlimited"
     }
   ],
   "additions": [
@@ -104,6 +122,22 @@
       "atk": null,
       "def": null,
       "text": "Target 3 Level 2 or lower Normal Monsters in your Graveyard; Special Summon them from the Graveyard.",
+      "pool": "Extra Card Pool",
+      "printedinTCG": "Yes",
+      "ban_status": "unlimited"
+    },
+    {
+      "password": "36995273",
+      "name": "Degenerate Circuit",
+      "type": "Spell",
+      "subType": "Continuous",
+      "attribute": null,
+      "monsterType": "Continuous",
+      "class": null,
+      "level": null,
+      "atk": null,
+      "def": null,
+      "text": "The controller of this card pays 500 Life Points during each of their Standby Phases (this is not optional). Monster Cards that would be returned from the field to the hand are removed from play instead.",
       "pool": "Extra Card Pool",
       "printedinTCG": "Yes",
       "ban_status": "unlimited"

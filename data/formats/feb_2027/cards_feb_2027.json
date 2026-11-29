@@ -19037,7 +19037,7 @@
     "text": "FLIP: Add 1 Trap Card from your Graveyard to your hand.",
     "pool": "Normal Goat Cardpool",
     "printedinTCG": "Yes",
-    "ban_status": "unlimited"
+    "ban_status": "limited"
   },
   {
     "password": "20765952",
@@ -35296,22 +35296,6 @@
     "ban_status": "semi-limited"
   },
   {
-    "password": "40771118",
-    "name": "Sentence of Doom",
-    "type": "Trap",
-    "subType": "Continuous",
-    "attribute": null,
-    "monsterType": "Continuous",
-    "class": null,
-    "level": null,
-    "atk": null,
-    "def": null,
-    "text": "You can target any number of your Fiend monsters that are banished or in your GY, up to the number of \"Destiny Board\" and/or \"Spirit Message\" cards you control; add them to your hand. You can send this card from your Spell & Trap Zone to the GY; place 1 \"Spirit Message\" card from your hand, Deck, or GY in your Spell & Trap Zone. (This is treated as being placed by the effect of \"Destiny Board\".) You can only use 1 \"Sentence of Doom\" effect per turn, and only once that turn.",
-    "pool": "Extra Card Pool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
     "password": "24461358",
     "name": "Ragged Records of Rites",
     "type": "Spell",
@@ -35323,22 +35307,6 @@
     "atk": null,
     "def": null,
     "text": "Reveal 1 Ritual Spell from your hand or Deck, and if you do, add 1 monster from your Deck to your hand that mentions that Spell's name. If a face-up Ritual Monster(s) you control leaves the field by card effect while this card is in your GY, and you do not control any face-up monsters, other than Ritual Monsters (except during the Damage Step): You can add this card from your GY to your hand. You can only use each effect of \"Ragged Records of Rites\" once per turn.",
-    "pool": "Extra Card Pool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
-    "password": "6614221",
-    "name": "Fog King",
-    "type": "Monster",
-    "subType": "Effect",
-    "attribute": "Water",
-    "monsterType": "Spellcaster",
-    "class": null,
-    "level": 7,
-    "atk": 0,
-    "def": 0,
-    "text": "You can Tribute 1 monster, or no monsters, to Normal Summon (but not Set) this card. The ATK of this card becomes the combined original ATK of the Tributed monsters. Neither player can Tribute cards.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
     "ban_status": "unlimited"
@@ -35739,6 +35707,22 @@
     "atk": null,
     "def": null,
     "text": "Target 3 Level 2 or lower Normal Monsters in your Graveyard; Special Summon them from the Graveyard.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "unlimited"
+  },
+  {
+    "password": "36995273",
+    "name": "Degenerate Circuit",
+    "type": "Spell",
+    "subType": "Continuous",
+    "attribute": null,
+    "monsterType": "Continuous",
+    "class": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "text": "The controller of this card pays 500 Life Points during each of their Standby Phases (this is not optional). Monster Cards that would be returned from the field to the hand are removed from play instead.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
     "ban_status": "unlimited"
