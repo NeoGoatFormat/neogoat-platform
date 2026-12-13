@@ -4736,22 +4736,6 @@
     "ban_status": "forbidden"
   },
   {
-    "password": "11593137",
-    "name": "Chaos Trap Hole",
-    "type": "Trap",
-    "subType": "Counter",
-    "attribute": null,
-    "monsterType": "Counter",
-    "class": null,
-    "level": null,
-    "atk": null,
-    "def": null,
-    "text": "When a LIGHT or DARK monster(s) would be Summoned: Pay 2000 LP; negate the Summon of the LIGHT and DARK monster(s), and if you do, banish it.",
-    "pool": "Extra Card Pool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
     "password": "47829960",
     "name": "Chaosrider Gustaph",
     "type": "Monster",
@@ -6608,22 +6592,6 @@
     "ban_status": "unlimited"
   },
   {
-    "password": "43892408",
-    "name": "Dark Magician Girl the Dragon Knight",
-    "type": "Monster",
-    "subType": "Fusion",
-    "attribute": "DARK",
-    "monsterType": "Dragon",
-    "class": "Effect",
-    "level": 7,
-    "atk": 2600,
-    "def": 1700,
-    "text": "\"Dark Magician Girl\" + 1 Dragon monster\nMust be Fusion Summoned with the above Fusion Materials or with \"The Eye of Timaeus\". Once per turn (Quick Effect): You can send 1 card from your hand to the GY, then target 1 face-up card on the field; destroy that target.",
-    "pool": "Extra Card Pool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
     "password": "50725996",
     "name": "Dark Magician Knight",
     "type": "Monster",
@@ -7277,7 +7245,7 @@
     "text": "Send all cards in your hand and on your side of the field to the Graveyard. Call the type of card (Spell, Trap, or Monster) on top of your Deck. If you call it right, exchange your current Life Points with your opponent's current ones.",
     "pool": "Normal Goat Cardpool",
     "printedinTCG": "Yes",
-    "ban_status": "forbidden"
+    "ban_status": "unlimited"
   },
   {
     "password": "69542930",
@@ -7357,7 +7325,7 @@
     "text": "Activate only while you control \"Necrovalley\". Both players discard all Monster Cards in their hands.",
     "pool": "Normal Goat Cardpool",
     "printedinTCG": "Yes",
-    "ban_status": "forbidden"
+    "ban_status": "limited"
   },
   {
     "password": "39719977",
@@ -7948,22 +7916,6 @@
     "def": 1000,
     "text": "This monster hides in a saucer and only appears when executing an attack.",
     "pool": "Normal Goat Cardpool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
-    "password": "41113025",
-    "name": "Diskblade Rider",
-    "type": "Monster",
-    "subType": "Effect",
-    "attribute": "WIND",
-    "monsterType": "Fiend",
-    "class": null,
-    "level": 4,
-    "atk": 1700,
-    "def": 1500,
-    "text": "Once per turn: You can target 1 Normal Trap Card in your Graveyard; banish that target, and if you do, this card gains 500 ATK until the end of your opponent's turn.",
-    "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
     "ban_status": "unlimited"
   },
@@ -9292,22 +9244,6 @@
     "def": 1200,
     "text": "Elemental HERO Avian + \"Elemental HERO Burstinatrix\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways. When this card destroys a monster by battle and sends it to the Graveyard: Inflict damage to your opponent equal to the ATK of the destroyed monster.",
     "pool": "Normal Goat Cardpool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
-    "password": "52031567",
-    "name": "Elemental HERO Mudballman",
-    "type": "Monster",
-    "subType": "Fusion",
-    "attribute": "EARTH",
-    "monsterType": "Warrior",
-    "class": "Effect",
-    "level": 6,
-    "atk": 1900,
-    "def": 3000,
-    "text": "\"Elemental HERO Bubbleman\" + \"Elemental HERO Clayman\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways.",
-    "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
     "ban_status": "unlimited"
   },
@@ -13277,7 +13213,7 @@
     "text": "After damage calculation, when this card is destroyed by battle with an opponent's monster: Banish that monster, also banish this card.",
     "pool": "Normal Goat Cardpool",
     "printedinTCG": "Yes",
-    "ban_status": "limited"
+    "ban_status": "semi-limited"
   },
   {
     "password": "29618570",
@@ -14396,22 +14332,6 @@
     "def": 2000,
     "text": "A massive beetle with a tough carapace and a dangerous horn.",
     "pool": "Normal Goat Cardpool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
-    "password": "37412656",
-    "name": "Hero Blast",
-    "type": "Trap",
-    "subType": "Normal",
-    "attribute": null,
-    "monsterType": "Normal",
-    "class": null,
-    "level": null,
-    "atk": null,
-    "def": null,
-    "text": "Target 1 \"Elemental HERO\" Normal Monster in your Graveyard; add that target to your hand, then if your opponent controls any monsters with ATK less than or equal to that target's ATK, destroy 1 of them.",
-    "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
     "ban_status": "unlimited"
   },
@@ -17837,7 +17757,7 @@
     "text": "Once per turn: You can Tribute 1 face-up Plant monster; Special Summon 1 Plant monster from your Deck.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
-    "ban_status": "semi-limited"
+    "ban_status": "limited"
   },
   {
     "password": "17985575",
@@ -25613,7 +25533,7 @@
     "text": "Activate only when an opponent's monster declares an attack. Destroy the attacking monster.",
     "pool": "Normal Goat Cardpool",
     "printedinTCG": "Yes",
-    "ban_status": "unlimited"
+    "ban_status": "semi-limited"
   },
   {
     "password": "32268901",
@@ -31629,7 +31549,7 @@
     "text": "If you control a Spellcaster monster: Target 1 monster you control; Tribute that target, then Special Summon 1 Spellcaster monster from your hand, then you can destroy 1 monster on the field.",
     "pool": "OCG Goat Cardpool",
     "printedinTCG": "Yes",
-    "ban_status": "semi-limited"
+    "ban_status": "unlimited"
   },
   {
     "password": "4206964",
@@ -34720,6 +34640,22 @@
     "ban_status": "unlimited"
   },
   {
+    "password": "25824484",
+    "name": "Sylvan Hermitree",
+    "type": "Monster",
+    "subType": "Effect",
+    "attribute": "FIRE",
+    "monsterType": "Plant",
+    "class": null,
+    "level": 8,
+    "atk": 2700,
+    "def": 1800,
+    "text": "Once per turn: You can excavate the top card of your Deck, and if it is a Plant-Type monster, send it to the Graveyard, and if you do, draw 1 card. Otherwise, place it on the bottom of your Deck. If this card is excavated from the Deck and sent to the Graveyard by a card effect: Look at up to 3 cards from the top of your Deck, then place them on the top of the Deck in any order.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "limited"
+  },
+  {
     "password": "1073952",
     "name": "Magic Planter",
     "type": "Spell",
@@ -34861,7 +34797,7 @@
     "text": "1 \"Elemental HERO\" monster + 1 FIRE monster\nMust be Fusion Summoned. If this card destroys an opponent's monster by battle: Draw 1 card.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
-    "ban_status": "limited"
+    "ban_status": "semi-limited"
   },
   {
     "password": "21593977",
@@ -35232,22 +35168,6 @@
     "ban_status": "unlimited"
   },
   {
-    "password": "10667321",
-    "name": "Ancient Rules",
-    "type": "Spell",
-    "subType": "Normal",
-    "attribute": null,
-    "monsterType": "Normal",
-    "class": null,
-    "level": null,
-    "atk": null,
-    "def": null,
-    "text": "Special Summon 1 Level 5 or higher Normal Monster from your hand.",
-    "pool": "Extra Card Pool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
     "password": "35539880",
     "name": "Birthright",
     "type": "Trap",
@@ -35261,7 +35181,7 @@
     "text": "Activate this card by targeting 1 Normal Monster in your GY; Special Summon that target in face-up Attack Position. When this card leaves the field, destroy that monster. When that monster leaves the field, destroy this card.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
-    "ban_status": "semi-limited"
+    "ban_status": "unlimited"
   },
   {
     "password": "5183693",
@@ -35293,7 +35213,7 @@
     "text": "Discard 1 card; add 1 \"Destiny Board\" or 1 Level 8 Fiend monster from your Deck or GY to your hand. You can banish this card from your GY, except the turn this card was sent to the GY; place any number of \"Destiny Board\" and/or \"Spirit Message\" cards with different names from your hand or GY on the bottom of the Deck in any order, then draw the same number of cards. You can only use each effect of \"Dark Spirit's Mastery\" once per turn.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
-    "ban_status": "semi-limited"
+    "ban_status": "unlimited"
   },
   {
     "password": "24461358",
@@ -35549,7 +35469,7 @@
     "text": "1 \"Elemental HERO\" monster + 1 DARK monster\nMust be Fusion Summoned. Gains 100 ATK for each \"Elemental HERO\" monster in your GY.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
-    "ban_status": "limited"
+    "ban_status": "unlimited"
   },
   {
     "password": "73778008",
@@ -35696,22 +35616,6 @@
     "ban_status": "unlimited"
   },
   {
-    "password": "96383838",
-    "name": "Tri-Wight",
-    "type": "Spell",
-    "subType": "Normal",
-    "attribute": null,
-    "monsterType": "Normal",
-    "class": null,
-    "level": null,
-    "atk": null,
-    "def": null,
-    "text": "Target 3 Level 2 or lower Normal Monsters in your Graveyard; Special Summon them from the Graveyard.",
-    "pool": "Extra Card Pool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
     "password": "36995273",
     "name": "Degenerate Circuit",
     "type": "Spell",
@@ -35723,6 +35627,118 @@
     "atk": null,
     "def": null,
     "text": "The controller of this card pays 500 Life Points during each of their Standby Phases (this is not optional). Monster Cards that would be returned from the field to the hand are removed from play instead.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "unlimited"
+  },
+  {
+    "password": "68833958",
+    "name": "Back-Up Rider",
+    "type": "Spell",
+    "subType": "Normal",
+    "attribute": null,
+    "monsterType": "Normal",
+    "class": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "text": "Target 1 face-up monster on the field; it gains 1500 ATK until the end of this turn.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "semi-limited"
+  },
+  {
+    "password": "99458769",
+    "name": "Reign-Beaux, Overlord of Dark World",
+    "type": "Monster",
+    "subType": "Effect",
+    "attribute": "DARK",
+    "monsterType": "Fiend",
+    "class": null,
+    "level": 7,
+    "atk": 2500,
+    "def": 1800,
+    "text": "If this card is discarded from your hand to your Graveyard by an opponent's card effect: Special Summon this card from the Graveyard. When this card is Special Summoned this way: Destroy all monsters your opponent controls OR all Spell/Trap Cards they control.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "unlimited"
+  },
+  {
+    "password": "71218746",
+    "name": "Drillroid",
+    "type": "Monster",
+    "subType": "Effect",
+    "attribute": "EARTH",
+    "monsterType": "Machine",
+    "class": null,
+    "level": 4,
+    "atk": 1600,
+    "def": 1600,
+    "text": "Before damage calculation, if this card attacks a Defense Position monster: Destroy that monster.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "unlimited"
+  },
+  {
+    "password": "7602840",
+    "name": "UFOroid",
+    "type": "Monster",
+    "subType": "Effect",
+    "attribute": "LIGHT",
+    "monsterType": "Machine",
+    "class": null,
+    "level": 6,
+    "atk": 1200,
+    "def": 1200,
+    "text": "When this card is destroyed by battle and sent to the Graveyard, you can Special Summon 1 Machine-Type monster with 1500 or less ATK from your Deck in face-up Attack Position.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "unlimited"
+  },
+  {
+    "password": "51232472",
+    "name": "Gren, Tactician of Dark World",
+    "type": "Monster",
+    "subType": "Effect",
+    "attribute": "DARK",
+    "monsterType": "Fiend",
+    "class": null,
+    "level": 2,
+    "atk": 300,
+    "def": 500,
+    "text": "If this card is discarded to the Graveyard by a card effect: Target 1 Spell/Trap Card on the field; destroy that target.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "unlimited"
+  },
+  {
+    "password": "25847467",
+    "name": "Kahkki, Guerilla of Dark World",
+    "type": "Monster",
+    "subType": "Effect",
+    "attribute": "DARK",
+    "monsterType": "Fiend",
+    "class": null,
+    "level": 2,
+    "atk": 300,
+    "def": 500,
+    "text": "If this card is discarded to the Graveyard by a card effect: Target 1 monster on the field; destroy that target.",
+    "pool": "Extra Card Pool",
+    "printedinTCG": "Yes",
+    "ban_status": "unlimited"
+  },
+  {
+    "password": "32752319",
+    "name": "UFOroid Fighter",
+    "type": "Monster",
+    "subType": "Fusion",
+    "attribute": "LIGHT",
+    "monsterType": "Machine",
+    "class": "Effect",
+    "level": 10,
+    "atk": null,
+    "def": null,
+    "text": "\"UFOroid\" + 1 Warrior-Type monster\nA Fusion Summon of this card can only be conducted with the above Fusion Material Monsters. The original ATK and DEF of this card become equal to the combined original ATK of the 2 Fusion Material Monsters you used for the Fusion Summon of this card.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
     "ban_status": "unlimited"
