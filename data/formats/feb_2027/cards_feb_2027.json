@@ -27245,7 +27245,7 @@
     "text": "Tribute 1 DARK monster with 1000 or less ATK; your opponent takes no damage until the end of the next turn after this card resolves, also, you look at your opponent's hand and all monsters they control, and if you do, destroy the monsters among them with 1500 or more ATK, then your opponent can destroy up to 3 monsters with 1500 or more ATK in their Deck.",
     "pool": "OCG Goat Cardpool",
     "printedinTCG": "Yes",
-    "ban_status": "limited"
+    "ban_status": "forbidden"
   },
   {
     "password": "35346968",
@@ -31837,7 +31837,7 @@
     "text": "Cannot be Special Summoned. During the End Phase of the turn this card is Normal Summoned or flipped face-up: Return it to the hand. When this card is Normal Summoned or flipped face-up: Target 1 face-up monster on the field; change that target to face-down Defense Position.",
     "pool": "Normal Goat Cardpool",
     "printedinTCG": "Yes",
-    "ban_status": "unlimited"
+    "ban_status": "limited"
   },
   {
     "password": "27769400",
@@ -35291,22 +35291,6 @@
     "atk": null,
     "def": null,
     "text": "During your 1st Standby Phase after this card's activation: Show 1 Fusion Monster in your Extra Deck and send the Fusion Materials listed on it from your Main Deck to the GY. During your 2nd Standby Phase after this card's activation: Fusion Summon 1 Fusion Monster from your Extra Deck with the same name as the monster you showed, and target it with this card. When this card leaves the field, destroy that target. When that target is destroyed, destroy this card.",
-    "pool": "Extra Card Pool",
-    "printedinTCG": "Yes",
-    "ban_status": "unlimited"
-  },
-  {
-    "password": "82099401",
-    "name": "Crystal Seer",
-    "type": "Monster",
-    "subType": "Effect",
-    "attribute": "Water",
-    "monsterType": "Spellcaster",
-    "class": "Flip",
-    "level": 1,
-    "atk": 100,
-    "def": 100,
-    "text": "FLIP: Excavate the top 2 cards of your Deck, then add 1 of them to your hand, then place the other on the bottom of your Deck.",
     "pool": "Extra Card Pool",
     "printedinTCG": "Yes",
     "ban_status": "unlimited"

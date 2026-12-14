@@ -2,7 +2,7 @@
   "formatId": "feb_2027",
   "name": "NeoGoat February 2027",
   "status": "draft",
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-14",
   "base": {
     "formatId": "dec_2026",
     "version": 7,
@@ -99,6 +99,18 @@
       "name": "Birthright",
       "from": "semi-limited",
       "to": "unlimited"
+    },
+    {
+      "password": "34853266",
+      "name": "Tsukuyomi",
+      "from": "unlimited",
+      "to": "limited"
+    },
+    {
+      "password": "57728570",
+      "name": "Crush Card Virus",
+      "from": "limited",
+      "to": "forbidden"
     }
   ],
   "removals": [
@@ -111,6 +123,12 @@
     {
       "password": "41113025",
       "name": "Diskblade Rider",
+      "pool": "Extra Card Pool",
+      "from": "unlimited"
+    },
+    {
+      "password": "82099401",
+      "name": "Crystal Seer",
       "pool": "Extra Card Pool",
       "from": "unlimited"
     },
