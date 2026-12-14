@@ -2,7 +2,7 @@
 
 This deckbuilding draft was updated on December 14, 2026. It uses [December 2026 v7](../dec_2026/) as its base. December remains the active format.
 
-The [full list](cards_feb_2027.json) contains 2,233 cards, including 107 in the Extra Card Pool. Of the 2,201 playable cards, 53 are limited, 21 are semi-limited and 2,127 are unlimited. The remaining 32 cards are forbidden.
+The [full list](cards_feb_2027.json) contains 2,234 cards, including 108 in the Extra Card Pool. Of the 2,202 playable cards, 54 are limited, 21 are semi-limited and 2,127 are unlimited. The remaining 32 cards are forbidden.
 
 ## Copy limits
 
@@ -28,7 +28,7 @@ The [full list](cards_feb_2027.json) contains 2,233 cards, including 107 in the 
 
 ## Extra Card Pool
 
-The draft adds 11 cards and removes nine. Removed cards are outside the pool and do not count toward the 32 forbidden cards.
+The draft adds 12 cards and removes nine. Removed cards are outside the pool and do not count toward the 32 forbidden cards.
 
 | Added card | February 2027 draft |
 | --- | --- |
@@ -43,6 +43,7 @@ The draft adds 11 cards and removes nine. Removed cards are outside the pool and
 | Gren, Tactician of Dark World | Unlimited (3) |
 | Kahkki, Guerilla of Dark World | Unlimited (3) |
 | UFOroid Fighter | Unlimited (3) |
+| Dangerous Frightfur Nightmary | Limited (1) |
 
 ### Removed cards
 
@@ -56,4 +57,4 @@ The draft adds 11 cards and removes nine. Removed cards are outside the pool and
 - Sentence of Doom
 - Chaos Trap Hole
 
-The [change list](changes.json) records all 37 differences from December v7.
+The [change list](changes.json) records all 38 differences from December v7.
